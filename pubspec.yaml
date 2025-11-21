@@ -25,10 +25,14 @@ dependencies:
   equatable: ^2.0.5
   json_annotation: ^4.9.0
 
-  # Firebase
+  # Firebase (sudah ada)
   firebase_core: ^3.6.0
   firebase_auth: ^5.3.3
   cloud_firestore: ^5.4.4
+
+  # 🔔 Notifikasi
+  firebase_messaging: ^15.0.0
+  flutter_local_notifications: ^17.1.2
 
 dev_dependencies:
   flutter_test:
